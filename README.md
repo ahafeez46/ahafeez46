@@ -86,13 +86,40 @@ My objective is to connect my existing business and marketing experience with em
 
 ## Selected Projects
 
-### RightGrowth — Marketing & Growth Intelligence
+### RightGrowth — Marketing & Growth Intelligence for Ecommerce 
 
 A digital product that brings together my experience in digital marketing, marketing strategy, analytics, and business decision-making.
 
 The platform explores how businesses can make more informed marketing and growth decisions through data, technology, and structured analytical approaches.
 
 [Explore RightGrowth](https://rightgrowth.app)
+
+## 📊 RightGrowth — Lead Generation & Revenue Growth Simulator
+
+I built [RightGrowth](https://leads.rightgrowth.app) to help lead-generation businesses forecast how advertising spend translates into qualified leads, closed deals, and operating profit.
+
+Marketers can compare channels, identify sales funnel bottlenecks, and simulate different marketing strategies to maximize revenue and profitability.
+
+### 🚀 Key Features
+
+- Multi-channel marketing performance analysis
+- Interactive sales funnel simulator
+- Revenue and profitability forecasting
+- Customer acquisition cost (CAC) and lifetime value (LTV)
+- Marketing budget optimization
+- What-if scenario comparison
+- Breakeven and sensitivity analysis
+- Monte Carlo risk simulations
+- Intelligent marketing recommendations
+- Multi-currency support
+
+### 🛠️ Tech Stack
+
+React | TypeScript | Tailwind CSS | Recharts | Vite
+
+### 🔗 Project Link
+
+[Visit RightGrowth Lead Simulator](https://leads.rightgrowth.app)
 
 ### Factor Analysis — Consumer & Marketing Intelligence
 
